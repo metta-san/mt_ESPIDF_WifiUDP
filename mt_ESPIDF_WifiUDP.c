@@ -1,6 +1,6 @@
 
-#include "wifi_udp.h"
-#include "wifi_controller.h"
+#include "mt_ESPIDF_WifiUDP.h"
+#include "mt_ESPIDF_WifiController.h"
 
 #include <string.h>
 #include <unistd.h>

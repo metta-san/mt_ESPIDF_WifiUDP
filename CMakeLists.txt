@@ -1,5 +1,5 @@
 idf_component_register(
-    SRCS "wifi_udp.c"
+    SRCS "mt_ESPIDF_WifiUDP.c"
     INCLUDE_DIRS "include"
-    REQUIRES wifi_controller
+    REQUIRES mt_ESPIDF_WifiController
 )

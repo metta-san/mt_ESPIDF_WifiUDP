@@ -1,6 +1,6 @@
 
-#ifndef WIFI_UDP_H
-#define WIFI_UDP_H
+#ifndef MT_ESPIDF_WIfIUDP_H
+#define MT_ESPIDF_WIfIUDP_H
 
 #include "lwip/sockets.h"
 

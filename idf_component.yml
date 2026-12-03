@@ -1,5 +1,5 @@
 version: "1.0.0"
-discription: "ESP-IDF wifi_controller component"
+description: "ESP-IDF wifi_controller component"
 url: "https://github.com/metta-san/mt_ESPIDF_WifiUDP"
 dependencies:
-  idf:">=5.0"
+  idf: ">=5.0"
